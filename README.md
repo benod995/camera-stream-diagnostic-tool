@@ -14,3 +14,5 @@ Protex AI take-home assignment by Ben O'Donnell.
 - [Client report](documents/Client%20Report.pdf)
 - [Python source and sample CSV](source/)
 - [Sample screenshot, results and error log](sample-results/)
+
+The application is for Windows. Third-party licence notices are in [licenses](licenses/).
