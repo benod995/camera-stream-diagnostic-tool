@@ -12,7 +12,7 @@ Protex AI take-home assignment by Ben O'Donnell.
 
 - [How-to guide](documents/How%20To%20Guide.pdf)
 - [Client report](documents/Client%20Report.pdf)
-- [Python code and build files](source/)
+- [Python source and sample CSV](source/)
 - [Sample screenshot, results and error log](sample-results/)
 
 The current application is for Windows. The supplied test URLs use HTTP, so these results do not confirm RTSP connectivity. Third-party licence notices are in [licenses](licenses/).
