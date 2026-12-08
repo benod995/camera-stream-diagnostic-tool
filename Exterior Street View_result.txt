@@ -1,0 +1,3 @@
+Exterior Street View
+Warning: supplied link uses http, not RTSP.
+Frame captured. Picture saved: Exterior Street View.jpg

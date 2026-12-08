@@ -1,0 +1,3 @@
+Interior Warehouse View
+Warning: supplied link uses http, not RTSP.
+Video check failed. No picture saved. Error details: Interior Warehouse View_error.txt
